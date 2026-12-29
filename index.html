@@ -882,7 +882,7 @@ form.addEventListener('submit',function(e){
    1. Deploy the Apps Script from the setup guide as a Web app.
    2. Paste the Web app URL (ends in /exec) between the quotes below.
    Customer details are sent only to your own script and are never logged or shown. */
-var SHEETS_URL='https://script.google.com/macros/s/AKfycbwy38og-iyxYAJtqIWBWaJ_4VYXgcdLkS3_mNo9tgFjaXws7_c4DRaVuJwrrRJnNspqPA/exec';
+var SHEETS_URL='https://script.google.com/macros/s/AKfycbw1vvos411XTHituhJ4tSQ1pNFyjzTK_HTxx1W_k2wOtCgIK49jiPN3PMYsAIopUTlhwg/exec';
 function submitQuote(f){
   if(!SHEETS_URL){ return new Promise(function(res){ setTimeout(res,900); }); } /* preview mode: nothing is sent */
   if($('#f-trap').value) return Promise.resolve(); /* spam trap filled: pretend success, send nothing */
